@@ -4,8 +4,8 @@ A Trello-like board for [immediately.run](https://immediately.run) whose collabo
 **semantically correct**: several people edit one board live, and git stays the board's truth at rest.
 
 Trololo is the proof of concept for
-[`COLLABORATION_SESSIONS_SPEC`](https://github.com/immediately-run/docs/blob/main/content/specs/COLLABORATION_SESSIONS_SPEC.mdx)
-§15. Work is tracked in the docs repo under the `collaboration-sessions` project.
+[`COLLABORATION_SESSIONS_SPEC`](https://github.com/immediately-run/specifications/blob/main/content/specs/COLLABORATION_SESSIONS_SPEC.mdx)
+§15. HQ tracks the [collaboration sessions project](https://github.com/immediately-run/hq/blob/main/tickets/projects/collaboration-sessions.mdx).
 
 ## What is here (phase P1, R3-969)
 
